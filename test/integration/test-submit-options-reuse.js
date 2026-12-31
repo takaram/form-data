@@ -3,7 +3,6 @@
 var assert = require('assert');
 var http = require('http');
 var URL = require('url').URL;
-var assign = require('object.assign');
 var FormData = require('../../');
 
 var expected = [];
@@ -40,8 +39,8 @@ server.listen(0, '127.0.0.1', function () {
   var headers = { 'X-Test-Header': 'custom' };
   var cases = [
     options,
-    assign({}, options, { method: 'put', headers: headers }),
-    Object.freeze(assign({}, options, { headers: Object.freeze({}) }))
+    Object.assign({}, options, { method: 'put', headers: headers }),
+    Object.freeze(Object.assign({}, options, { headers: Object.freeze({}) }))
   ];
   if (typeof URL === 'function') {
     cases.push(new URL('http://' + options.host + ':' + options.port + options.path));

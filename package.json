@@ -44,8 +44,7 @@
     "asynckit": "^0.4.0",
     "combined-stream": "^1.0.8",
     "hasown": "^2.0.4",
-    "mime-types": "^2.1.35",
-    "object.assign": "^4.1.7"
+    "mime-types": "^2.1.35"
   },
   "devDependencies": {
     "@ljharb/eslint-config": "^22.2.5",
